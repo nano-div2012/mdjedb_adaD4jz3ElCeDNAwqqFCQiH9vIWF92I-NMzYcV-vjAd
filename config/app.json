@@ -1,6 +1,10 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "Nexvora ai by vio",
+  "packageName": "com.web2apk.nexvoraaibyvio1pvz",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "audio",
+    "wake_lock"
+  ]
 }
